@@ -1,0 +1,26 @@
+{
+  "title": "Photograph in a Drawer",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "G minor",
+  "description": "",
+  "genre": "Emotional Piano",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "emotional",
+    "piano"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 62,
+  "download": false,
+  "createdAt": "2026-11-29",
+  "demo": false,
+  "slug": "photograph-in-a-drawer-53b47530",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
