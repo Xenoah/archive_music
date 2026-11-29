@@ -1,0 +1,26 @@
+{
+  "title": "Goodbye at Dawn",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "B minor",
+  "description": "",
+  "genre": "Emotional Piano",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "emotional",
+    "piano"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 70,
+  "download": false,
+  "createdAt": "2026-11-30",
+  "demo": false,
+  "slug": "goodbye-at-dawn-93173a6f",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
