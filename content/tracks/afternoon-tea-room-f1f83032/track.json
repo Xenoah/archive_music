@@ -1,0 +1,26 @@
+{
+  "title": "Afternoon Tea Room",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "C major",
+  "description": "",
+  "genre": "Cozy Piano",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "cozy",
+    "piano"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 76,
+  "download": false,
+  "createdAt": "2026-12-01",
+  "demo": false,
+  "slug": "afternoon-tea-room-f1f83032",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
