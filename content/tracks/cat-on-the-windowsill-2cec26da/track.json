@@ -1,0 +1,26 @@
+{
+  "title": "Cat on the Windowsill",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "F major",
+  "description": "",
+  "genre": "Cozy Piano",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "cozy",
+    "piano"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 72,
+  "download": false,
+  "createdAt": "2026-12-02",
+  "demo": false,
+  "slug": "cat-on-the-windowsill-2cec26da",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
