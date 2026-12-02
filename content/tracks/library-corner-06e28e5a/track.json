@@ -1,0 +1,26 @@
+{
+  "title": "Library Corner",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "G major",
+  "description": "",
+  "genre": "Cozy Piano",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "cozy",
+    "piano"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 66,
+  "download": false,
+  "createdAt": "2026-12-03",
+  "demo": false,
+  "slug": "library-corner-06e28e5a",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
