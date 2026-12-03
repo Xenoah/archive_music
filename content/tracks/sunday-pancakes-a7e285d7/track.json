@@ -1,0 +1,26 @@
+{
+  "title": "Sunday Pancakes",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "D major",
+  "description": "",
+  "genre": "Cozy Piano",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "cozy",
+    "piano"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 80,
+  "download": false,
+  "createdAt": "2026-12-04",
+  "demo": false,
+  "slug": "sunday-pancakes-a7e285d7",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
