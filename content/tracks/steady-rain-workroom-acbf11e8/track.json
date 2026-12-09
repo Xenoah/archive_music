@@ -1,0 +1,26 @@
+{
+  "title": "Steady Rain Workroom",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "D major",
+  "description": "",
+  "genre": "Focus Ambient",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "focus",
+    "ambient"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 66,
+  "download": false,
+  "createdAt": "2026-12-10",
+  "demo": false,
+  "slug": "steady-rain-workroom-acbf11e8",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
