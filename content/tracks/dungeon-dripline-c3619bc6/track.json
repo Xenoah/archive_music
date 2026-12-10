@@ -1,0 +1,25 @@
+{
+  "title": "Dungeon Dripline",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "D minor",
+  "description": "",
+  "genre": "Dark Ambient",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "ambient"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 60,
+  "download": false,
+  "createdAt": "2026-12-11",
+  "demo": false,
+  "slug": "dungeon-dripline-c3619bc6",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
