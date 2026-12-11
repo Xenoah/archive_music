@@ -1,0 +1,25 @@
+{
+  "title": "Catacombs Air",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "E minor",
+  "description": "",
+  "genre": "Dark Ambient",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "ambient"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 56,
+  "download": false,
+  "createdAt": "2026-12-12",
+  "demo": false,
+  "slug": "catacombs-air-d85315d0",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
