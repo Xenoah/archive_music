@@ -1,0 +1,25 @@
+{
+  "title": "Derelict Station",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "C minor",
+  "description": "",
+  "genre": "Sci-Fi Ambient",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "ambient"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 72,
+  "download": false,
+  "createdAt": "2026-12-13",
+  "demo": false,
+  "slug": "derelict-station-c4659c9f",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
