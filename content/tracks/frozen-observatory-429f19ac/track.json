@@ -1,0 +1,25 @@
+{
+  "title": "Frozen Observatory",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "A minor",
+  "description": "",
+  "genre": "Sci-Fi Ambient",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm",
+    "ambient"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 64,
+  "download": false,
+  "createdAt": "2026-12-14",
+  "demo": false,
+  "slug": "frozen-observatory-429f19ac",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": "midi.mid"
+}
