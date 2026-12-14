@@ -1,0 +1,24 @@
+{
+  "title": "Long Road",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "A major",
+  "description": "",
+  "genre": "Other",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 84,
+  "download": false,
+  "createdAt": "2026-12-15",
+  "demo": false,
+  "slug": "long-road-d2b30e33",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": null
+}
