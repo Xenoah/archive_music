@@ -1,0 +1,24 @@
+{
+  "title": "Still Water",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "D major",
+  "description": "",
+  "genre": "Other",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 66,
+  "download": false,
+  "createdAt": "2026-12-16",
+  "demo": false,
+  "slug": "still-water-86a408c6",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": null
+}
