@@ -1,0 +1,24 @@
+{
+  "title": "Low Tide",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "D minor",
+  "description": "",
+  "genre": "Other",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 72,
+  "download": false,
+  "createdAt": "2026-12-18",
+  "demo": false,
+  "slug": "low-tide-589334f0",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": null
+}
