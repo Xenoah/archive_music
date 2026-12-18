@@ -1,0 +1,24 @@
+{
+  "title": "Open Window",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "D major",
+  "description": "",
+  "genre": "Other",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 66,
+  "download": false,
+  "createdAt": "2026-12-19",
+  "demo": false,
+  "slug": "open-window-b05e5c9a",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": null
+}
