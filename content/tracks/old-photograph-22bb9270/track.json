@@ -1,0 +1,24 @@
+{
+  "title": "Old Photograph",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "A minor",
+  "description": "",
+  "genre": "Other",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 66,
+  "download": false,
+  "createdAt": "2026-12-24",
+  "demo": false,
+  "slug": "old-photograph-22bb9270",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": null
+}
