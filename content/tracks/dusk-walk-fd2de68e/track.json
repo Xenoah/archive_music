@@ -1,0 +1,24 @@
+{
+  "title": "Dusk Walk",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "D minor",
+  "description": "",
+  "genre": "Other",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 92,
+  "download": false,
+  "createdAt": "2026-12-25",
+  "demo": false,
+  "slug": "dusk-walk-fd2de68e",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": null
+}
