@@ -1,0 +1,24 @@
+{
+  "title": "Cafe Corner",
+  "artist": "Xenoah",
+  "album": "",
+  "key": "G major",
+  "description": "",
+  "genre": "Other",
+  "license": "All rights reserved",
+  "status": "public",
+  "tags": [
+    "bgm"
+  ],
+  "generationTools": [
+    "Musio"
+  ],
+  "bpm": 84,
+  "download": false,
+  "createdAt": "2026-12-26",
+  "demo": false,
+  "slug": "cafe-corner-9e4881bc",
+  "audio": "original.mp3",
+  "cover": "cover.jpg",
+  "midi": null
+}
